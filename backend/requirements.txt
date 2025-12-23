@@ -1,0 +1,28 @@
+# FastAPI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# LangChain & community (compatible versions)
+langchain==0.1.0
+langchain-community==0.0.10
+
+# Vector Database (Windows-friendly)
+faiss-cpu==1.13.1
+
+# Document Processing
+pypdf2==3.0.1
+pillow==10.1.0
+pytesseract==0.3.10
+
+# Embeddings
+sentence-transformers==2.2.2
+
+# Evaluation
+ragas==0.1.1
+datasets==2.15.0
+
+# Additional utilities
+python-docx==1.1.0
+openpyxl==3.1.2
+requests==2.31.0
